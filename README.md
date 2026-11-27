@@ -63,6 +63,10 @@ An inbound REST integration built on the Salesforce platform. A single Apex REST
 ### Flows
 ![Flows](04-flows-list.png)
 
+## Demo video
+
+[Watch the demo video](demo.mp4): a walkthrough covering this org (XYZ Sales Management, Accounts and Sales Quotes) and the endpoint contract, plus the companion aurora-motors-appointment-booking app.
+
 ## Built with
 
 Apex REST (`@RestResource`, `@HttpPost`), JSON deserialization, custom objects with master-detail relationships, Salesforce Flow.
